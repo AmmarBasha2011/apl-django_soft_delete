@@ -1,0 +1,20 @@
+{
+  "name": "django_soft_delete",
+  "package": "django-soft-delete",
+  "version": "1.0.0",
+  "title": "مكتبة django_soft_delete — مكتبة django_softdelete للغة APL للغة APL",
+  "description": "مكتبة django_softdelete للغة APL. كلمات عربية للغة APL تلف حزمة django_softdelete.",
+  "entry": "django_soft_delete_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "django-soft-delete"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "django_soft_delete"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-django_soft_delete"
+}
